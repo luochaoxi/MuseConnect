@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="400" viewBox="0 0 1200 400"
+     role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">MuseConnect：自托管的 Muse 多账号网关</title>
+  <desc id="hero-desc">将 Meta muse.ai 个人智能体通过 Noise-XX WebSocket 协议直连桥接到 QQ OneBot、官方 QQ Bot、Telegram、飞书、钉钉、Discord、控制台、兼容 API 与 ACP v1 IDE。</desc>
+
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a201c"/>
+      <stop offset="55%" stop-color="#0f2b26"/>
+      <stop offset="100%" stop-color="#133831"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#81e5b6"/>
+      <stop offset="100%" stop-color="#dcfff3"/>
+    </linearGradient>
+    <pattern id="subtle-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e443c" stroke-width="1" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Base canvas (complete dark surface for GitHub light & dark themes) -->
+  <rect x="2" y="2" width="1196" height="396" rx="24" fill="url(#bg-grad)" stroke="#245047" stroke-width="1.5"/>
+  <rect x="626" y="20" width="550" height="360" rx="18" fill="url(#subtle-grid)" opacity="0.55"/>
+
+  <!-- Left column: Project identity & value proposition -->
+  <g id="title-block" transform="translate(52 46)">
+    <!-- Official MuseConnect routing-fork emblem -->
+    <g id="brand-mark">
+      <rect width="58" height="58" rx="15" fill="#17645b" stroke="#308478" stroke-width="1.5"/>
+      <path d="M14 29h11m0 0 13-12h6M25 29l13 12h6" stroke="#dcfff3" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="14" cy="29" r="3.6" fill="#b8ead8"/>
+      <circle cx="25" cy="29" r="4" fill="#f5fffc"/>
+      <circle cx="44" cy="17" r="3.6" fill="#81e5b6"/>
+      <circle cx="44" cy="41" r="3.6" fill="#81e5b6"/>
+    </g>
+
+    <!-- Context eyebrow pill -->
+    <rect x="74" y="11" width="388" height="36" rx="18" fill="#133831" stroke="#2c6358" stroke-width="1.2"/>
+    <circle cx="94" cy="29" r="5" fill="#81e5b6"/>
+    <text x="110" y="35" fill="#bfe8da"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="18" font-weight="600" letter-spacing="0.4">NOISE-XX WSS / SELF-HOSTED</text>
+
+    <!-- Project name -->
+    <text x="0" y="132" fill="#f3fbf8"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="58" font-weight="800" letter-spacing="-1.2">MuseConnect</text>
+
+    <!-- Concrete plain-language value -->
+    <text x="0" y="182" fill="#d3ece4"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="24" font-weight="500">在浏览器登录多个 Muse 账号</text>
+    <text x="0" y="218" fill="#d3ece4"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="24" font-weight="500">按聊天平台和 API Key 分配账号</text>
+
+    <!-- Key capability pills (real mechanisms, >= 18px) -->
+    <g transform="translate(0 256)">
+      <rect x="0" y="0" width="136" height="38" rx="10" fill="#143c35" stroke="#2a6257" stroke-width="1.2"/>
+      <text x="68" y="25" text-anchor="middle" fill="#dcfff3"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18" font-weight="600">独立对话</text>
+
+      <rect x="148" y="0" width="154" height="38" rx="10" fill="#143c35" stroke="#2a6257" stroke-width="1.2"/>
+      <text x="225" y="25" text-anchor="middle" fill="#dcfff3"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18" font-weight="600">额度历史</text>
+
+      <rect x="314" y="0" width="174" height="38" rx="10" fill="#2d2412" stroke="#7d5c21" stroke-width="1.2"/>
+      <text x="401" y="25" text-anchor="middle" fill="#f7d594"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18" font-weight="600">按账号开启 YOLO</text>
+    </g>
+  </g>
+
+  <!-- Right column: Project-native routing topology (Muse -> Router -> 4 surfaces) -->
+  <g id="routing-topology" transform="translate(640 32)">
+    <!-- Upstream Muse node -->
+    <rect x="0" y="118" width="174" height="90" rx="14" fill="#12342e" stroke="#367a6d" stroke-width="1.6"/>
+    <circle cx="24" cy="148" r="6" fill="#81e5b6"/>
+    <text x="40" y="155" fill="#f3fbf8"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="22" font-weight="700">muse.ai</text>
+    <text x="20" y="187" fill="#9bc7ba"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="18">Noise-XX WSS</text>
+
+    <!-- Proxy-only cue badge over link -->
+    <rect x="12" y="226" width="150" height="34" rx="17" fill="#292112" stroke="#856324" stroke-width="1.2"/>
+    <text x="87" y="249" text-anchor="middle" fill="#f6d28e"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18" font-weight="600">Proxy-Only</text>
+
+    <!-- Routing fork paths (4 balanced branches) -->
+    <path d="M 174 163 L 208 163" stroke="#81e5b6" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+    <path d="M 222 163 C 250 163, 250 42, 282 42" stroke="#81e5b6" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M 222 163 C 250 163, 250 124, 282 124" stroke="#81e5b6" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M 222 163 C 250 163, 250 206, 282 206" stroke="#81e5b6" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M 222 163 C 250 163, 250 288, 282 288" stroke="#81e5b6" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+
+    <!-- Center router hub node -->
+    <circle cx="222" cy="163" r="14" fill="#17645b" stroke="#dcfff3" stroke-width="2.4"/>
+    <circle cx="222" cy="163" r="5" fill="#dcfff3"/>
+
+    <!-- Branch 1: QQ & Official QQ Bot -->
+    <g transform="translate(282 6)">
+      <rect width="236" height="72" rx="13" fill="#12342e" stroke="#2c6358" stroke-width="1.5"/>
+      <circle cx="22" cy="28" r="5" fill="#81e5b6"/>
+      <text x="36" y="34" fill="#f3fbf8"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="21" font-weight="700">QQ / 官方 QQ Bot</text>
+      <text x="22" y="59" fill="#9bc7ba"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18">OneBot / OpenAPI v2</text>
+    </g>
+
+    <!-- Branch 2: Telegram, Feishu, DingTalk, Discord -->
+    <g transform="translate(282 88)">
+      <rect width="236" height="72" rx="13" fill="#12342e" stroke="#2c6358" stroke-width="1.5"/>
+      <circle cx="22" cy="28" r="5" fill="#81e5b6"/>
+      <text x="36" y="34" fill="#f3fbf8"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="21" font-weight="700">Telegram / Discord</text>
+      <text x="22" y="59" fill="#9bc7ba"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18">飞书 / 钉钉</text>
+    </g>
+
+    <!-- Branch 3: beUI Web Console -->
+    <g transform="translate(282 170)">
+      <rect width="236" height="72" rx="13" fill="#12342e" stroke="#2c6358" stroke-width="1.5"/>
+      <circle cx="22" cy="28" r="5" fill="#81e5b6"/>
+      <text x="36" y="34" fill="#f3fbf8"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="21" font-weight="700">beUI 控制台</text>
+      <text x="22" y="59" fill="#9bc7ba"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18">账号分配与主动推送</text>
+    </g>
+
+    <!-- Branch 4: ACP v1 IDE -->
+    <g transform="translate(282 252)">
+      <rect width="236" height="72" rx="13" fill="#12342e" stroke="#367a6d" stroke-width="1.5"/>
+      <circle cx="22" cy="28" r="5" fill="#81e5b6"/>
+      <text x="36" y="34" fill="#f3fbf8"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="21" font-weight="700">API / ACP v1</text>
+      <text x="22" y="59" fill="#9bc7ba"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18">LLM 客户端与 IDE</text>
+    </g>
+  </g>
+</svg>
